@@ -1,0 +1,9 @@
+.DS_Store
+DerivedData/
+*.gguf
+*.xcuserstate
+xcuserdata/
+vendor/llama.cpp/
+__pycache__/
+
+safari-generated/

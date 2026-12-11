@@ -1,0 +1,11 @@
+{
+  "manifest_version": 3,
+  "name": "PLaMo Page Translation",
+  "version": "0.1.0",
+  "description": "PLaMoによるSafariページ翻訳の開発用ひな形",
+  "permissions": ["activeTab", "scripting"],
+  "action": {
+    "default_title": "ページ翻訳",
+    "default_popup": "popup.html"
+  }
+}
